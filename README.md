@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there, I'm Teddy 👋
 
-<!--
-**teddyBear-zsh/teddyBear-zsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack Developer from México | Linux enthusiast | Arch user btw 😄 (I always want to say it)
 
-Here are some ideas to get you started:
+🔧 **What I do:**
+- Fullstack & mobile development (my day-to-day)
+- Python scripts and automation to make my life easier
+- Experimenting with cybersecurity (my next rabbit hole)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐧 **My setup:** Arch Linux - constantly learning, breaking things, and fixing them
+
+💡 This GitHub is my personal playground showcasing my projects, system configurations, and continuous learning journey.
+
+✨ If you find something useful, feel free to use it or collaborate!
+
+📫 Open to collaboration, knowledge sharing, and connecting with fellow developers
